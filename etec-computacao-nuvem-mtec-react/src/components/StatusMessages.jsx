@@ -12,7 +12,7 @@ export function ErrorMessage({ message, onRetry }) {
   return (
     <div className="message" role="alert">
       <h2 className="message__title">Não foi possível carregar os países</h2>
-      <p className="message__text">{message} Verifique sua conexão e tente de novo.</p>
+      <p className="message__text">{message}</p>
       <button type="button" className="button" onClick={onRetry}>
         Tentar novamente
       </button>
